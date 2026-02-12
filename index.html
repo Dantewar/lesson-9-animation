@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FrontEnd is fun</title>
+
+  <!-- Externa CSS-filer -->
+  <link rel="stylesheet" href="styles/reset.css" />
+  <link rel="stylesheet" href="styles/styles.css" />
+
+  <!-- Externt animationsbibliotek -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
+</head>
+<body>
+
+  <main class="wrap">
+    <section class="card">
+
+      <!-- Hover på knappen används som trigger -->
+      <button class="cta" type="button">Hover me</button>
+
+      <!-- animate__animated krävs för animate.css -->
+      <h1 class="title animate__animated">FrontEnd is fun</h1>
+
+      <p class="sub">CSS • Animations • Creativity</p>
+
+      <!-- Element med keyframes-animation i CSS -->
+      <div class="decor">
+        <span class="shape"></span>
+        <span class="shape"></span>
+        <span class="shape"></span>
+      </div>
+
+      <p class="note">
+        Hover the button to animate the text and shapes
+      </p>
+
+    </section>
+  </main>
+
+  <!-- JavaScript startar animate.css-animationen varje hover -->
+  <script>
+    const btn = document.querySelector(".cta");
+    const title = document.querySelector(".title");
+
+    btn.addEventListener("mouseenter", () => {
+      title.classList.remove("animate__zoomInDown");
+      void title.offsetWidth; // nollställer animationen
+      title.classList.add("animate__zoomInDown");
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+/* Säkerställer konsekvent box-modell */
+* {
+  box-sizing: border-box;
+}
+
+/* Tar bort webbläsarens standardmarginal */
+body {
+  margin: 0;
+}
+
+/* Förhindrar overflow och gör media responsiv */
+img,
+svg {
+  max-width: 100%;
+  display: block;
+}
+
+/* Ärver typsnitt från body */
+button {
+  font: inherit;
+}
